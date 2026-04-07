@@ -1,0 +1,138 @@
+/* 基礎重置，防止縮小 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+body {
+    /* 1. 背景：橢圓發光從標題後方開始 (#1d1f24 -> #000000) */
+    background: radial-gradient(ellipse 70% 50% at 50% 32%, #1d1f24 0%, #000000 90%);
+    background-color: #000;
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* 導覽列 */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 35px 50px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 14px;
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.reg-link {
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* 中央對齊容器 */
+.viewport {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 60px;
+}
+
+.content {
+    text-align: center;
+    width: 100%;
+    max-width: 630px; /* 鎖定寬度，不讓內容縮小 */
+}
+
+.title {
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: #afafaf;
+    margin-bottom: 35px;
+}
+
+/* --- 登入卡片：正確的寬度與間距 --- */
+.login-card {
+    background-color: rgba(18, 18, 18, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 60px 65px;
+    border-radius: 10px;
+    text-align: left; /* 確保內部元件左對齊 */
+    margin-bottom: 40px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+}
+
+.input-field label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.input-field input {
+    width: 100%;
+    height: 60px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: 1px solid #333;
+    border-radius: 4px;
+    color: white;
+    font-size: 18px;
+    padding: 0 15px;
+    margin-bottom: 35px;
+}
+
+/* 繼續按鈕 */
+.btn-next {
+    background-color: #d1d1d1;
+    color: #000;
+    border: none;
+    padding: 16px 52px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-next:hover {
+    background-color: #fff;
+}
+
+/* 底部連結 */
+.help-footer {
+    color: #4da6ff;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* 客服圖示 */
+.chat-fab {
+    position: fixed;
+    bottom: 35px;
+    right: 40px;
+    background-color: #313e4d;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
